@@ -1,0 +1,20 @@
+
+{% if product %}
+  <div class="novask-container">
+    <a
+      href="/apps/novask-room/?product_id={{ product.id }}&handle={{ product.handle | url_encode }}"
+      class="novask-button"
+    >
+      🏠 See It In My Room
+    </a>
+  </div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "NovaSK Room Visualizer",
+  "target": "section",
+  "stylesheet": "novask.css",
+  "settings": []
+}
+{% endschema %}
